@@ -4,6 +4,7 @@ on:
   schedule:
     # * is a special character in YAML, so quote this string
     - cron: "7,37 * * * *"
+  workflow_dispatch:
 
 jobs:
   test-schedule:
